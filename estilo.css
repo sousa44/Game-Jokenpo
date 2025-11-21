@@ -1,0 +1,149 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* header */
+
+#navegacao-topo{
+    background-color: #030303;
+}
+
+#navegacao-topo a{
+    color: #f1f1f1;
+}
+
+#navegacao-topo a:hover{
+    background-color: #EED2EE;
+    color: black;
+}
+
+/* fontes */ 
+
+@font-face {
+    font-family: 'title';
+    src: url(nasalization/Nasalization\ Rg.otf);
+}
+
+
+#titulo-principal{
+    font-family: 'title';
+    font-size: 80px;
+    margin-top: 200px;
+     font-weight: bold;
+  animation: rainbow 2s infinite linear;
+   
+    
+   
+    
+}
+
+
+/* resultado */
+
+.tamanhoTextoResultado{
+    font-size: 50px;
+}
+
+
+#resultado {
+  width: 200px;
+  height: 200px;
+ 
+  border-radius: 50%;
+  padding: 20px;
+}
+
+
+.jogadas{
+     width: 150px;
+  height: 150px;
+ border-radius: 50%;
+ border: 1px solid black;
+  
+}
+
+.jogadas:hover{
+    cursor: pointer;
+    padding: 80px;
+   
+}
+
+#punhoFechado{
+    background: url(mao.png) no-repeat;
+    background-size: cover;
+    background-color:#87CEFA ;
+   
+}
+
+#maoAberta{
+    background: url(mao-aberta.png) no-repeat;
+     background-size: cover;
+     background-color:#87CEFA ;
+      
+}
+
+
+#dedosCruzados{
+    background: url(dedos-cruzados.png) no-repeat;
+     background-size: cover;
+     background-color:#87CEFA ;
+}
+
+/* animaçoes */
+
+@keyframes rainbow {
+  0%   { color: red; }
+  20%  { color: orange; }
+  40%  { color: yellow; }
+  60%  { color: green; }
+  80%  { color: blue; }
+  100% { color: purple; }
+}
+
+
+
+
+
+.progress{
+   margin-top: 100px;
+     animation: progressColors 2s infinite linear;
+}
+
+
+
+/* media queries */
+
+/* X-Small devices (portrait phones, less than 576px)*/
+@media (max-width: 575.98px) { 
+
+    #titulo-principal{
+        font-size: 50px;
+    }
+
+    #caixa-jogadas{
+        flex-wrap: wrap;
+    }
+ }
+
+/* Small devices (landscape phones, less than 768px)*/
+@media (max-width: 767.98px) {
+
+     #titulo-principal{
+        font-size: 50px;
+    }
+
+     #caixa-jogadas{
+        flex-wrap: wrap;
+    }
+  }
+
+/* Medium devices (tablets, less than 992px)*/
+@media (max-width: 991.98px) { }
+
+/* Large devices (desktops, less than 1200px)*/
+@media (max-width: 1199.98px) {  }
+
+/* X-Large devices (large desktops, less than 1400px)*/
+@media (max-width: 1399.98px) {  }
